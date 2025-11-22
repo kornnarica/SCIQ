@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct ScienceZombeApp: App {
+struct ScienceQuizApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }
